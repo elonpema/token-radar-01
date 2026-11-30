@@ -1,15 +1,17 @@
 <!doctype html>
+<!-- Token Radar dashboard shell. The board itself is rendered by app.js
+     from the generated data.js; this page only provides the mount point. -->
 <html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Token Radar: pre-token protocols ranked by implied value</title>
-<link rel="stylesheet" href="app.css">
-</head>
-<body>
-<a class="skip" href="#board">Skip to the board</a>
-<main id="board" tabindex="-1" aria-busy="true"></main>
-<script src="../data.js"></script>
-<script src="app.js"></script>
-</body>
+  <head>
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1" name="viewport">
+    <title>Token Radar — which pre-token protocol is worth the most?</title>
+    <link href="app.css" rel="stylesheet">
+  </head>
+  <body>
+    <a href="#board" class="skip">Skip to the board</a>
+    <main tabindex="-1" aria-busy="true" id="board"></main>
+    <script src="../data.js"></script>
+    <script src="app.js"></script>
+  </body>
 </html>
